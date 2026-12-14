@@ -2,6 +2,10 @@
 
 **NINGYO** turns **VRoid Studio** (Steam / Windows, tested on **v2.16.0** & **v2.14.0+**) into a headless-capable, AI-controllable 3D character studio over **Model Context Protocol (MCP)** (`http://127.0.0.1:17891/mcp`).
 
+> **Why stop at 2D -> Live2D?** NINGYO lets AI agents build, restyle, pose, and **export full 3D `.vrm` characters directly from VRoid Studio** (example renders of **Aina Venara** — screenshots only):
+
+![Aina Venara 3D VRoid Showcase via NINGYO MCP](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_aina_vroid.jpg)
+
 It uses a **Modular Companion Extension Architecture**:
 - **`VroidStudioMcp.dll`** (upstream [`brainrom/vroid-studio-mcp`](https://github.com/brainrom/vroid-studio-mcp) v1.1.0, MIT) — kept clean and unmodified for effortless upstream updates.
 - **`NingyoExtensions.dll`** (NINGYO v2.0, MIT) — Harmony + BepInEx 6 IL2CPP companion plugin that hooks into `VroidStudioMcp` at runtime to add **15 new MCP tools**, upgrade `export_vrm` with optimization controls, and fix the post-`main_menu` / post-`export_vrm` camera freeze bug (`CameraRebindPatch`).
